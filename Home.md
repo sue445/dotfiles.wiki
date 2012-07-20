@@ -3,3 +3,10 @@
 
     alias ll='ls -l'
     alias bundle-vendor='bundle install --path vendor/bundle'
+
+## トラブルシューティング
+### NERDTree: 1 invalid bookmarks were read. See :help NERDTreeInvalidBookmarks for info.
+    rm -rf ~/.NERDTreeBookmarks
+
+http://wpscale.com/solve-vim-nerdtree-1-invalid-bookmarks-were-read/
+
