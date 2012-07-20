@@ -1,3 +1,3 @@
-# よく使うエイリアス
+# alias
 ## .bash_profile
     alias ll='ls -l'
