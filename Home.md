@@ -15,3 +15,4 @@ http://wpscale.com/solve-vim-nerdtree-1-invalid-bookmarks-were-read/
 * git
 * git-now
 * tree
+* phantonjs
