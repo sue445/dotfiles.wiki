@@ -11,3 +11,7 @@
 
 http://wpscale.com/solve-vim-nerdtree-1-invalid-bookmarks-were-read/
 
+## homebrew
+* git
+* git-now
+* tree
