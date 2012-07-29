@@ -16,3 +16,7 @@ http://wpscale.com/solve-vim-nerdtree-1-invalid-bookmarks-were-read/
 * git-now
 * tree
 * phantomjs
+
+## よく忘れる
+### Macのpath情報
+    /etc/paths
