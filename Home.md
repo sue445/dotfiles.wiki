@@ -2,7 +2,7 @@
 .bash_profile
 
     alias ll='ls -l'
-    alias bundle-vendor='bundle install --path vendor/bundle'
+    alias bi-vendor='bundle install --path vendor/bundle'
     alias be='bundle exec'
 
 ## トラブルシューティング
