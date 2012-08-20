@@ -3,7 +3,6 @@
 
     alias ll='ls -l'
     alias bi-vendor='bundle install --path vendor/bundle'
-    alias bu-vendor='bundle update --path vendor/bundle'
     alias be='bundle exec'
 
 ## トラブルシューティング
