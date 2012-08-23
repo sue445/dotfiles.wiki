@@ -4,6 +4,7 @@
     alias ll='ls -l'
     alias bi-vendor='bundle install --path vendor/bundle'
     alias be='bundle exec'
+    alias rake-dev='~/dotfiles/scripts/rake-dev.sh'
 
 ## トラブルシューティング
 ### NERDTree: 1 invalid bookmarks were read. See :help NERDTreeInvalidBookmarks for info.
