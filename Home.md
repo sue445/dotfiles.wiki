@@ -1,10 +1,14 @@
 ## よく使うalias
-.bash_profile
+.bash_profile辺りに書く
 
+### 汎用
     alias ll='ls -l'
+
+### Rails
     alias bi-vendor='bundle install --path vendor/bundle'
     alias be='bundle exec'
     alias rake-dev='~/dotfiles/scripts/rake-dev.sh'
+    alias rspec='rspec --color'
 
 ## トラブルシューティング
 ### NERDTree: 1 invalid bookmarks were read. See :help NERDTreeInvalidBookmarks for info.
