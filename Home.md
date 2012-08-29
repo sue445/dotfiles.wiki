@@ -35,7 +35,6 @@ export PS1='\[\033[32m\]\u@\h\[\033[00m\]:\[\033[34m\]\w\[\033[31m\]$(__git_ps1)
 * 参考
  * http://blog.ruedap.com/entry/20110706/mac_terminal_git_branch_name
  * brewでインストールした時点で下記のようにエイリアスが張られるため、git-completion.bashの個別インストールは不要
-
 ```
 $ ll /usr/local/etc/bash_completion.d/git-completion.bash
 lrwxr-xr-x  1 sue445  admin  65  8 29 10:27 /usr/local/etc/bash_completion.d/git-completion.bash -> ../../Cellar/git/1.7.12/etc/bash_completion.d/git-completion.bash
