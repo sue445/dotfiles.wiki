@@ -21,6 +21,9 @@ http://wpscale.com/solve-vim-nerdtree-1-invalid-bookmarks-were-read/
 * tree
 * phantomjs
 
-## よく忘れる
-### Macのpath情報
+## Mac
+### path情報
     /etc/paths
+
+### Gitの初期設定(タブ補完と色付け)
+    http://blog.ruedap.com/entry/20110706/mac_terminal_git_branch_name
