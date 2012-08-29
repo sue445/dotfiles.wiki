@@ -15,12 +15,6 @@
 
 http://wpscale.com/solve-vim-nerdtree-1-invalid-bookmarks-were-read/
 
-## homebrew
-* git
-* git-now
-* tree
-* phantomjs
-
 ## Mac
 ### path情報
     /etc/paths
@@ -28,3 +22,12 @@ http://wpscale.com/solve-vim-nerdtree-1-invalid-bookmarks-were-read/
 ### Gitの初期設定(タブ補完と色付け)
 http://blog.ruedap.com/entry/20110706/mac_terminal_git_branch_name
 を参考に
+
+## homebrew
+* git
+* git-now
+* tree
+* jsのTDD
+ * phantomjs
+ * prove
+
