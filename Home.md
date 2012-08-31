@@ -24,6 +24,9 @@ http://wpscale.com/solve-vim-nerdtree-1-invalid-bookmarks-were-read/
     /etc/paths
 
 ### Gitの初期設定(タブ補完と色付け)
+http://sue445.hatenablog.com/entry/2012/08/30/005627
+をみるのが早いかも
+
 * http://blog.ruedap.com/entry/20110706/mac_terminal_git_branch_name を参考に `.bash_profile` に追記
 * ただしbrewでインストールした時点で下記のようにエイリアスが張られるため、git-completion.bashの個別インストールは不要
 ```
