@@ -37,6 +37,8 @@ lrwxr-xr-x  1 sue445  admin  65  8 29 10:27 /usr/local/etc/bash_completion.d/git
 ``` bash
 source /usr/local/etc/bash_completion.d/git-completion.bash
 ```
+* 別ファイルからincludeする場合はこんな感じ
+ * https://github.com/sue445/dotfiles/blob/master/bash_completion_git.sh
 
 ## homebrew
 * git
