@@ -4,6 +4,7 @@
 ### 汎用
 ```
 alias ll='ls -l'
+alias g='git'
 ```
 
 ### Rails
