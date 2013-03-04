@@ -18,7 +18,7 @@ alias g='git'
 __git_complete g __git_main
 ```
 
-__git_completeはgit-completion.bashを読み込んだ後に書く
+`__git_complete` は `git-completion.bash` を読み込んだ後に書く
 
 
 ### Rails
