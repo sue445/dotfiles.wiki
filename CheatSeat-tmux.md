@@ -1,0 +1,2 @@
+* C-○
+ * Mac: Controll
