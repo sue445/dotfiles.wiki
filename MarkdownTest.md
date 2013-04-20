@@ -7,8 +7,18 @@ run groovy script on your [Google App Engine](https://developers.google.com/appe
 ```sh
 cp /path/to/app
 cp gaerminal.x.x.x.jar ./war/WEB-INF/lib
-cp gaerminal.x.x.x.jar ./war/WEB-INF/lib
+cp groovy.x.x.x.jar ./war/WEB-INF/lib
 ```
+If you use maven, add to `pom.xml`
+
+```xml
+<dependency>
+    <groupId>net.sue445</groupId>
+    <artifactId>gaerminal</artifactId>
+    <version>0.0.1</version>
+</dependency>
+```
+
 
 ## Commands
 ### Setup
