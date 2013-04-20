@@ -1,6 +1,8 @@
 # GAErminal(GAE + terminal) [![Build Status](https://travis-ci.org/sue445/gaerminal.png)](https://travis-ci.org/sue445/gaerminal)
+
 ## Overview
 run groovy script on your [Google App Engine](https://developers.google.com/appengine/) app
+(like as Jenkins script console)
 
 ## Install
 ### 1. add jar in your classpath
@@ -19,6 +21,14 @@ If you use maven, add to `pom.xml`
 </dependency>
 ```
 
+2. edit `web.xml`
+example
+https://github.com/sue445/gaerminal/blob/master/web/WEB-INF/web.xml
+
+3. run app and access
+```sh
+open http://localhost:8888/gaerminal/
+```
 
 ## Commands
 ### Setup
