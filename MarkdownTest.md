@@ -5,7 +5,7 @@ run groovy script on your [Google App Engine](https://developers.google.com/appe
 (like as Jenkins script console)
 
 ## Sample
-![image](http://cdn-ak.f.st-hatena.com/images/fotolife/s/sue445/20130420/20130420174335.png?1366447425)
+![image](http://cdn-ak.f.st-hatena.com/images/fotolife/s/sue445/20130420/20130420175006_original.png)
 
 ## Install
 ### 1. add jar in your classpath
