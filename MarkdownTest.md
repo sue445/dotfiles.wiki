@@ -24,11 +24,12 @@ If you use maven, add to `pom.xml`
 </dependency>
 ```
 
-2. edit `web.xml`
+### 2. edit `web.xml`
 example
+
 https://github.com/sue445/gaerminal/blob/master/web/WEB-INF/web.xml
 
-3. run app and access
+### 3. run app and access
 ```sh
 open http://localhost:8888/gaerminal/
 ```
