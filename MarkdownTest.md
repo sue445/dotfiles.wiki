@@ -29,6 +29,8 @@ example
 
 https://github.com/sue445/gaerminal/blob/master/web/WEB-INF/web.xml
 
+if you forget `<security-constraint>` section, anyone can access gaerminal !
+
 ### 3. run app and access
 ```sh
 open http://localhost:8888/gaerminal/
