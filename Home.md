@@ -1,1 +1,1 @@
-* [jenkins-plugin-release](Jenkinsプラグインリリースコマンド)
+* [Jenkinsプラグインリリースコマンド](jenkins-plugin-release)
